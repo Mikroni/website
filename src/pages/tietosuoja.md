@@ -7,28 +7,28 @@ title: Tietosuojaseloste
 
 ## Tiivistelmä
 
-Keräämme sinusta ne samat henkilötiedot mitkä käytännössä kaikki muutkin yritykset. Jos olet asiakkaamme tai liikekumppanimme, käytämme niitä sopimusvelvotteiden täyttämiseen ja viestintään. Jos et ole asiakkaamme, käytämme niitä pääasiassa markkinointiin ja myynniin edistämiseen. Pääosa tiedoistasi säilytetään EU-alueella, mutta henkilötietoja säilytetään myös Yhdysvalloissa asianmukaisin suojatoimin (Data Privacy Framework). Emme luovuta tietojasi kolmansille osapuolille kaupallisiin tarkoituksiin. Saamme tiedot pääasiassa sinulta, työnantajaltasi tai julkisista lähteistä (esim. YTJ).
+Jos olet asiakkaamme tai liikekumppanimme, keräämme sinulta henkilötietoja sopimusvelvotteiden täyttämiseen ja viestintään. Jos et ole asiakkaamme, käytämme niitä markkinointiin ja myynniin edistämiseen. Tietojasi säilytetään lähtökohtaisesti EU-alueella, mutta tarvittaessa myös Yhdysvalloissa asianmukaisin EU:n hyväksymin suojatoimin (Data Privacy Framework). Emme luovuta tietojasi kolmansille osapuolille kaupallisiin tarkoituksiin. Saamme tiedot pääasiassa sinulta, työnantajaltasi tai julkisista lähteistä (esim. YTJ).
 
-Markkinointisivustollamme ei käytetä evästeitä, mutta alustoillamme niitä käytetään tunnistautumiseen ja analytiikkaan. Seuraavat toimijat käsittelevät tietojasi lukuumme: Google, Zestia Ltd sekä heidän tytäryhtiönsä CapsuleCRM Inc, Fennoa Oy, Slack, PostHog sekä perintätoimisto jos et maksa laskujasi ajallaan.
+Markkinointisivustollamme ei käytetä evästeitä, mutta alustoillamme niitä käytetään tunnistautumiseen ja analytiikkaan. Seuraavat toimijat käsittelevät tietojasi lukuumme: Google, Zestia Ltd sekä heidän tytäryhtiönsä CapsuleCRM Inc, Fennoa Oy, Slack, PostHog sekä tarvittaessa perintätoimisto.
 
 ## 0. Perustiedot
 
-Tässä tietosuojaselosteessa kerrotaan, kuinka Mikroni Digital käsittelee henkilötietojasi esimerkiksi, jos vierailet verkkosivustollamme tai olet asiakkaamme, liikekumppanimme, asiakasprospekti tai uutiskirjeen tilaaja. Käsittelemme henkilötietojasi vastuullisesti ja sitoudumme pitämään ne turvassa, kuten tässä tietosuojaselosteessa on kuvattu.
+Tässä tietosuojaselosteessa kerrotaan, kuinka Mikroni Digital Oy käsittelee henkilötietojasi esimerkiksi, jos vierailet verkkosivustollamme tai olet asiakkaamme, liikekumppanimme, asiakasprospekti tai uutiskirjeen tilaaja. Käsittelemme henkilötietojasi vastuullisesti ja sitoudumme pitämään ne turvassa, kuten tässä tietosuojaselosteessa on kuvattu.
 
 Tämä seloste on laadittu EU:n yleisen tietosuoja-asetuksen (GDPR) mukaisesti.
 
-Laadittu 27.6.2025. Päivitetty viimeksi 29.6.2025.
+Laadittu 27.6.2025. Päivitetty viimeksi 26.12.2026.
 
 ## 1. Rekisterinpitäjä
 
-Mikroni Digital (Y-tunnus 3235836-5) \
-c/o Askelvirta Offices, Ahjokatu 14-16, 40320 JYVÄSKYLÄ
+Mikroni Digital Oy (Y-tunnus 3660067-3) \
+Koulutie 19 B, 42300 JÄMSÄNKOSKI
 
 Yhteyshenkilö tietosuoja-asioissa: Roni Äikäs, roni@mikroni.fi
 
 ## 2. Rekisterin kuvaus
 
-Mikroni Digitalin asiakas- ja markkinointirekisteri.
+Mikroni Digital Oy:n asiakas- ja markkinointirekisteri.
 
 ## 3. Mitä tietoja keräämme ja miksi?
 
@@ -94,7 +94,7 @@ Henkilötiedot saadaan pääasiassa rekisteröidyltä itseltään tai tämän ty
 
 ## 6. Henkilötietojen käsittelijät
 
-Mikroni Digitalilla henkilötietojasi käsittelee ainoastaan yrityksen henkilökunta ja tarvittaessa alihankkijat, joiden kanssa on voimassa oleva salassapitosopimus.
+Mikroni Digital Oy:lla henkilötietojasi käsittelee ainoastaan yrityksen henkilökunta ja tarvittaessa alihankkijat, joiden kanssa on voimassa oleva salassapitosopimus.
 
 Tämän lisäksi käytämme toimintamme mahdollistamiseen ulkopuolisia palveluita, jotka saattavat käsitellä henkilötietojasi lukuumme:
 
@@ -126,7 +126,7 @@ Rekisterin tietoja ei käytetä automaattiseen päätöksentekoon eikä rekister
 
 Käsittelemme henkilötietojasi huolellisesti ja noudatamme hyvää tietosuojakäytäntöä. Henkilötiedot on suojattu asianmukaisin teknisin ja organisatorisin toimenpitein.
 
-Tietojärjestelmät ja palvelut, joissa henkilötietoja käsitellään, on suojattu palomuureilla, salasanoin ja muilla teknisillä keinoilla. Pääsy henkilötietoihin on rajattu vain niille Mikroni Digitalin työntekijöille ja alihankkijoille, jotka tarvitsevat tietoja työtehtäviensä suorittamiseen. Jokaisella käyttäjällä on henkilökohtaiset käyttäjätunnukset ja salasanat. Työntekijät ja alihankkijat ovat sitoutuneet noudattamaan salassapitovelvollisuutta.
+Tietojärjestelmät ja palvelut, joissa henkilötietoja käsitellään, on suojattu palomuureilla, salasanoin ja muilla teknisillä keinoilla. Pääsy henkilötietoihin on rajattu vain niille Mikroni Digital Oy:n työntekijöille ja alihankkijoille, jotka tarvitsevat tietoja työtehtäviensä suorittamiseen. Jokaisella käyttäjällä on henkilökohtaiset käyttäjätunnukset ja salasanat. Työntekijät ja alihankkijat ovat sitoutuneet noudattamaan salassapitovelvollisuutta.
 
 Fyysisten aineistojen osalta pääsy on rajattu.
 
@@ -170,4 +170,4 @@ Saatamme seurata sähköpostien avaamisia ja niissä olevien linkkien klikkauksi
 
 ## 12. Muutokset tähän tietosuojaselosteeseen
 
-Mikroni Digitalilla on oikeus muuttaa tätä tietosuojaselostetta ajoittain ilmoittamalla siitä verkkosivuillaan. Suosittelemme tarkistamaan tietosuojaselosteen sisällön säännöllisesti.
+Mikroni Digital Oy:lla on oikeus muuttaa tätä tietosuojaselostetta ajoittain ilmoittamalla siitä verkkosivuillaan. Suosittelemme tarkistamaan tietosuojaselosteen sisällön säännöllisesti.
